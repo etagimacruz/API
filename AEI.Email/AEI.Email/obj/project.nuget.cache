@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "3Epr0HBYLwc=",
+  "success": true,
+  "projectFilePath": "\\\\deluge\\E$\\Projects\\AEI.Email\\AEI.Email\\AEI.Email.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\etagimacruz\\.nuget\\packages\\microsoft.netcore.platforms\\1.1.0\\microsoft.netcore.platforms.1.1.0.nupkg.sha512",
+    "C:\\Users\\etagimacruz\\.nuget\\packages\\netstandard.library\\2.0.3\\netstandard.library.2.0.3.nupkg.sha512",
+    "C:\\Users\\etagimacruz\\.nuget\\packages\\newtonsoft.json\\13.0.4\\newtonsoft.json.13.0.4.nupkg.sha512"
+  ],
+  "logs": []
+}

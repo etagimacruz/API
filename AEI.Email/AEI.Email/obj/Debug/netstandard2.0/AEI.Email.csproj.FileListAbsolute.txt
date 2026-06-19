@@ -1,0 +1,10 @@
+\\deluge\E$\Projects\AEI.Email\AEI.Email\bin\Debug\netstandard2.0\AEI.Email.deps.json
+\\deluge\E$\Projects\AEI.Email\AEI.Email\bin\Debug\netstandard2.0\AEI.Email.dll
+\\deluge\E$\Projects\AEI.Email\AEI.Email\bin\Debug\netstandard2.0\AEI.Email.pdb
+\\deluge\E$\Projects\AEI.Email\AEI.Email\obj\Debug\netstandard2.0\AEI.Email.csproj.AssemblyReference.cache
+\\deluge\E$\Projects\AEI.Email\AEI.Email\obj\Debug\netstandard2.0\AEI.Email.GeneratedMSBuildEditorConfig.editorconfig
+\\deluge\E$\Projects\AEI.Email\AEI.Email\obj\Debug\netstandard2.0\AEI.Email.AssemblyInfoInputs.cache
+\\deluge\E$\Projects\AEI.Email\AEI.Email\obj\Debug\netstandard2.0\AEI.Email.AssemblyInfo.cs
+\\deluge\E$\Projects\AEI.Email\AEI.Email\obj\Debug\netstandard2.0\AEI.Email.csproj.CoreCompileInputs.cache
+\\deluge\E$\Projects\AEI.Email\AEI.Email\obj\Debug\netstandard2.0\AEI.Email.dll
+\\deluge\E$\Projects\AEI.Email\AEI.Email\obj\Debug\netstandard2.0\AEI.Email.pdb
